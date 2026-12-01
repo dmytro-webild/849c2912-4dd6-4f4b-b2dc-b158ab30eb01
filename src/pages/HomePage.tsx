@@ -223,7 +223,7 @@ export default function HomePage() {
               date: "2025",
               description: "Weatherproof caulking sealing around commercial windows and exterior masonry wall openings.",
               href: "#contact-dark-form-card",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3CAbs2mtVAarsbwSrty8hTuKmCw/uploaded-1795618371676-qbtn0wk6.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3CAbs2mtVAarsbwSrty8hTuKmCw/uploaded-1795618371673-pxa0lvu8.jpg",
               imageAlt: "freshly caulked vertical brick joint"
             },
             {
@@ -241,7 +241,7 @@ export default function HomePage() {
               date: "2025",
               description: "Grinding out deteriorated mortar joints and refilling with matching breathable mortar.",
               href: "#contact-dark-form-card",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3CAbs2mtVAarsbwSrty8hTuKmCw/uploaded-1795618371673-pxa0lvu8.jpg?_wi=2",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3CAbs2mtVAarsbwSrty8hTuKmCw/uploaded-1795618371675-tazytfpm.jpg",
               imageAlt: "Classic Beautiful Textured Brick Wall"
             }
           ]}
