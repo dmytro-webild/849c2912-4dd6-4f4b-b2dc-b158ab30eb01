@@ -9,14 +9,14 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #800000;
+  --primary-cta: #b23b29;
   --primary-cta-text: #ffffff;
   --secondary-cta: #ffffff;
-  --secondary-cta-text: #1a1a1a;
-  --background-accent: #800000;
+  --secondary-cta-text: #1c1e22;
+  --background-accent: #b23b29;
 
-  --background: #f4eee8;
-  --foreground: #1a1a1a;
+  --background: #e8ebed;
+  --foreground: #1c1e22;
   --card: #ffffff;
   --card-foreground: var(--foreground);
   --popover: var(--card);
@@ -25,16 +25,16 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #fdf7f1;
-  --muted-foreground: #545351;
+  --muted: #dbe0e6;
+  --muted-foreground: #5a626a;
   --accent: var(--background-accent);
-  --accent-foreground: #aaaaaa;
-  --deep: #111111;
+  --accent-foreground: #ffffff;
+  --deep: #1c1e22;
   --deep-foreground: #ffffff;
-  --destructive: #e5484d;
-  --destructive-foreground: #161616;
-  --border: #e0dbd5;
-  --input: #e0dbd5;
+  --destructive: #d9381e;
+  --destructive-foreground: #ffffff;
+  --border: #ccd1d7;
+  --input: #ccd1d7;
   --ring: var(--primary-cta);
 
   --font-heading: "Archivo", "Inter Display", ui-sans-serif, system-ui, sans-serif;
@@ -324,12 +324,12 @@
 
   [data-tone="deep"] {
     --foreground: var(--deep-foreground);
-    --muted-foreground: #545351;
+    --muted-foreground: #9ca3af;
   }
 
   [data-tone="deep"] :is(.bg-card, .kit-card) {
     --foreground: var(--card-foreground);
-    --muted-foreground: #545351;
+    --muted-foreground: #5a626a;
   }
 
   [data-tone="deep"] .btn-primary {
