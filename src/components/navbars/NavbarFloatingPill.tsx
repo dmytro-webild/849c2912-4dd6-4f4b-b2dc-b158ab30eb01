@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import useMenuDialog from "@/components/kit/useMenuDialog";
 
@@ -21,30 +21,10 @@ const variantSpring = { type: "spring", bounce: 0, duration: 0.8 } as const;
 
 const NavbarFloatingPill = ({ brand, logoSrc, navItems, cta, menuText = "Menu", closeText = "Close", introDelay = 0 }: NavbarFloatingPillProps) => {
   const [open, setOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
   const reduce = useReducedMotion();
   const panelRef = useRef<HTMLDivElement>(null);
 
   useMenuDialog(open, panelRef, () => setOpen(false));
-
-  useEffect(() => {
-    let frame = 0;
-    const check = () => {
-      frame = 0;
-      setScrolled(window.scrollY > 24);
-    };
-    const onScroll = () => {
-      if (!frame) frame = requestAnimationFrame(check);
-    };
-    check();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => {
-      cancelAnimationFrame(frame);
-      window.removeEventListener("scroll", onScroll);
-    };
-  }, []);
-
-  const solid = scrolled || open;
 
   return (
     <motion.nav
@@ -55,7 +35,7 @@ const NavbarFloatingPill = ({ brand, logoSrc, navItems, cta, menuText = "Menu", 
       className="fixed inset-x-0 top-[0.75rem] z-[60]"
     >
       <div
-        className={`relative mx-auto w-[calc(100%-1.5rem)] sm:w-[calc(100%-2.5rem)] max-w-[1440px] rounded-[var(--radius-card)] transition-colors duration-700 ${solid ? "bg-[color-mix(in_srgb,var(--card)_92%,transparent)] text-card-foreground backdrop-blur-[12px]" : "bg-transparent text-foreground"}`}
+        className="relative mx-auto w-[calc(100%-1.5rem)] sm:w-[calc(100%-2.5rem)] max-w-[1440px] rounded-[var(--radius-card)] bg-white text-card-foreground shadow-sm transition-colors duration-700"
       >
         <div className="flex h-[4rem] sm:h-[4.25rem] items-center justify-between gap-[var(--gap)] pl-[1rem] pr-[0.375rem] lg:pl-[1.25rem] lg:pr-[0.625rem]">
           <a href="#" aria-label={brand} className="flex min-h-[44px] shrink-0 items-center max-w-[60vw] sm:max-w-none">
