@@ -7,6 +7,7 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="chip" data-card="white" data-pattern="none">
       <header data-webild-section="Header">
         <NavbarFloatingPill
+          logoSrc="https://storage.googleapis.com/webild/users/user_3CAbs2mtVAarsbwSrty8hTuKmCw/uploaded-1796152053903-5n30tcgb.jpg"
           brand="Crack Fillers Caulking"
           navItems={[
             {
