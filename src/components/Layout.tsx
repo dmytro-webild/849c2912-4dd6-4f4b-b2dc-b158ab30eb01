@@ -44,6 +44,7 @@ export default function Layout() {
       <footer data-webild-section="Footer" data-section="footer">
         <FooterTrayWordmark
           brand="Crack Fillers Caulking"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3CAbs2mtVAarsbwSrty8hTuKmCw/uploaded-1796152475960-b44t38ik.jpg"
           columns={[
             {
               title: "Services",
