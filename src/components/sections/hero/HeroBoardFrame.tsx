@@ -97,7 +97,7 @@ const HeroBoardFrame = ({
       ref={sectionRef}
       data-scene
       aria-label={ariaLabel ?? "Hero"}
-      className={cn("relative isolate overflow-hidden bg-background pb-[var(--section-space)] pt-[clamp(6.5rem,9vw,8.5rem)] text-foreground", className)}
+      className={cn("relative isolate overflow-hidden bg-background pb-[var(--section-space)] pt-[clamp(8rem,11vw,10.5rem)] text-foreground", className)}
     >
       <div className="relative mx-auto flex w-[var(--container)] flex-col items-center text-center">
         {tag && (
