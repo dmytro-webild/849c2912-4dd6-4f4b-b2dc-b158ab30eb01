@@ -35,14 +35,14 @@ const NavbarFloatingPill = ({ brand, logoSrc, navItems, cta, menuText = "Menu", 
       className="fixed inset-x-0 top-[0.75rem] z-[60]"
     >
       <div
-        className="relative mx-auto w-[calc(100%-1.5rem)] sm:w-[calc(100%-2.5rem)] max-w-[1440px] rounded-[var(--radius-card)] bg-white text-card-foreground shadow-sm transition-colors duration-700"
+        className="relative mx-auto w-[calc(100%-0.75rem)] sm:w-[calc(100%-1.25rem)] lg:w-[calc(100%-1.75rem)] max-w-[1760px] rounded-[var(--radius-card)] bg-white text-card-foreground shadow-sm transition-colors duration-700"
       >
-        <div className="flex h-[4rem] sm:h-[4.25rem] items-center justify-between gap-[var(--gap)] pl-[1rem] pr-[0.375rem] lg:pl-[1.25rem] lg:pr-[0.625rem]">
-          <a href="#" aria-label={brand} className="flex min-h-[44px] shrink-0 items-center max-w-[60vw] sm:max-w-none">
+        <div className="flex h-[5.5rem] sm:h-[6.5rem] lg:h-[7.5rem] items-center justify-between gap-[var(--gap)] pl-[1rem] pr-[0.5rem] sm:pl-[1.5rem] sm:pr-[0.75rem] lg:pl-[2rem] lg:pr-[1rem]">
+          <a href="#" aria-label={brand} className="flex min-h-[44px] shrink-0 items-center max-w-[65vw] sm:max-w-none py-1">
             {logoSrc ? (
-              <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="h-[2.5rem] sm:h-[3rem] lg:h-[3.25rem] w-auto max-w-full object-contain" />
+              <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="h-[5rem] sm:h-[6rem] lg:h-[6.5rem] w-auto max-w-full object-contain" />
             ) : (
-              <p className="truncate font-[family-name:var(--font-heading)] text-sm sm:text-base md:text-lg lg:text-[length:var(--text-h3)] font-bold leading-none tracking-[var(--heading-tracking)] text-foreground">{brand}</p>
+              <p className="truncate font-[family-name:var(--font-heading)] text-lg sm:text-xl md:text-2xl lg:text-[length:calc(var(--text-h3)*1.5)] font-bold leading-none tracking-[var(--heading-tracking)] text-foreground">{brand}</p>
             )}
           </a>
 
@@ -104,7 +104,7 @@ const NavbarFloatingPill = ({ brand, logoSrc, navItems, cta, menuText = "Menu", 
               transition={reduce ? { duration: 0 } : variantSpring}
               className="overflow-hidden lg:absolute lg:right-0 lg:top-full lg:mt-[0.5rem] lg:w-[22rem] lg:rounded-[var(--radius-card)] lg:bg-card lg:text-card-foreground lg:hidden"
             >
-              <div className="flex max-h-[calc(100svh-6rem)] flex-col gap-[1.5rem] overflow-y-auto px-[1rem] pb-[1.25rem] pt-[0.5rem] lg:px-[1.25rem] lg:pt-[1rem]">
+              <div className="flex max-h-[calc(100svh-9rem)] flex-col gap-[1.5rem] overflow-y-auto px-[1rem] pb-[1.25rem] pt-[0.5rem] lg:px-[1.25rem] lg:pt-[1rem]">
                 <div className="flex flex-col">
                   {navItems.map((item, i) => (
                     <motion.a
